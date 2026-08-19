@@ -1,0 +1,5 @@
+Department - Student: Quan hệ 1-N
+Student - Course: Quan hệ N-N
+
+department_id đặt trong students để liên kết sinh viên với phòng ban
+Student và Course liên kết với nhau thông qua danh sách enrollments

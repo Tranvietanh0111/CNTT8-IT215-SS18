@@ -1,0 +1,22 @@
+Dữ liệu request body:
+- student_id
+- course_id
+
+Dữ liệu cần lấy từ database:
+- Student
+- Course
+- Enrollment
+
+Lỗi 404:
+- Sinh viên không tồn tại.
+- Khóa học không tồn tại.
+
+Lỗi 400:
+- Sinh viên INACTIVE.
+- Khóa học CLOSED.
+- Sinh viên đã đăng ký khóa học.
+- Khóa học đã đủ số lượng.
+
+Chỉ tạo Enrollment khi tất cả điều kiện đều hợp lệ.
+
+Đăng ký thành công trả về 201.
